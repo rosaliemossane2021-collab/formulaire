@@ -1,0 +1,109 @@
+<!DOCTYPE html><!--doctype determine la version utiliser-->
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>first</title>
+
+
+    <style>
+        #f1 {
+            width: 300px;
+            margin-top: 0px;
+            margin-left: 450px;
+            margin-right: 450px;
+            border-radius: 30px;
+            border-color: white;
+            background-color: white;
+            padding:40px;
+            box-shadow:0 8px 20px;
+            transition: 0.3s;
+            height: 350px;
+        }
+
+        #fg {
+            width: 900;
+            background-color: pink;
+        }
+
+        #b1 {
+            background-color: pink;
+        }
+
+        #b2 {
+            background-color: pink;
+        }
+
+        #i1 {
+            background-color: beige;
+        }
+        button{
+            cursor:pointer;
+           
+           }
+           div{display: block;}
+             label{display: block;}
+    </style>
+
+</head>
+
+<body>
+    <!-- <h1>informations</h1>-->
+    <fieldset id="fg">
+        <fieldset id="f1">
+            <legend><b> informations</b></legend>
+            <section>
+                <form>
+                    <div>
+                        <b><label for="prenom" id="l1">Entrer votre Prenom</label></b>
+                        <input type="text" name="prenom" id="prenom" placeholder="exemple Rosalie mossane" id="i1">
+                    </div>
+                   <div> <b><label for="nom">Entrer votre nom</label></b>
+                    <input type="text" name="nom" id="nom" placeholder="exemple nguede">
+                    </div>
+                    <div><b> <label for="email">Email</label></b>
+                        <input type="email" name="email" id="email" placeholder="exemple rosalie@gmail.com">
+                    </div>
+                    <div><b><label for="motdepasse" cursor="pointer">Mot de passe</label></b>
+                        <input type="password" name="motdepasse" id="motdepasse" placeholder="mot de passe" ;>
+                    </div>
+                    <div>
+                    <b> <label>SEXE</label></b>
+
+                    <input type="radio" name="masculin" id="masculin"> masculin</div>
+                    <input type="radio" name="feminin" id="feminin">Feminin</div>
+                    <div><b> <label>Situation matrimoniale</label></b>
+                    <input type="radio" name="marie" id=""> marié(e)</div>
+                    <input type="radio" name="celibataire" id=""> célibataire</div>
+
+                   <div> <b> <label for="profession" placeholder=""> profession </b></label>
+                    <SElect>
+                        <OPtion>choisissez votre profession</OPtion>
+                        <OPtion> ingenieur </OPtion>
+                        <OPtion> macon</OPtion>
+                        <OPtion> medecin</OPtion>
+                        <OPtion> sage femme</OPtion>
+                        <OPtion> menusiser</OPtion></div>
+
+                    </SElect><br>
+
+
+                    <button type="submit" id="b1"> envoyer</button>
+                    <button type="reset" id="b2"> annuler</button>
+            </section>
+            </form>
+        </fieldset>
+
+        <p><b> pour aller a la page competence </b><a href="competence.html">cliquer ici </a></p>
+
+        <p><b>pour aller a la page experience</b><a href="experience.html">cliquer ici </a></p>
+
+
+
+    </fieldset>
+
+</body>
+
+</html>
